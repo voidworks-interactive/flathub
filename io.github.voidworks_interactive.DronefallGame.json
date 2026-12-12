@@ -21,10 +21,10 @@
         "cp -r Linux.x86_64 Linux_Data UnityPlayer.so libdecor-0.so.0 libdecor-cairo.so /app/share/dronefall/",
         "chmod +x /app/share/dronefall/Linux.x86_64",
         "install -Dm755 dronefall /app/bin/dronefall",
-        "install -Dm644 io.github.voidworks_interactive.DronefallGame.desktop /app/share/applications/io.github.voidworks_interactive.DronefallGame.desktop",
-        "install -Dm644 io.github.voidworks_interactive.DronefallGame.metainfo.xml /app/share/metainfo/io.github.voidworks_interactive.DronefallGame.metainfo.xml",
-        "install -Dm644 io.github.voidworks_interactive.DronefallGame.png /app/share/icons/hicolor/256x256/apps/io.github.voidworks_interactive.DronefallGame.png",
-        "install -Dm644 LICENSE /app/share/licenses/io.github.voidworks_interactive.DronefallGame/LICENSE"
+        "install -Dm644 ${FLATPAK_ID}.desktop /app/share/applications/${FLATPAK_ID}.desktop",
+        "install -Dm644 ${FLATPAK_ID}.metainfo.xml /app/share/metainfo/${FLATPAK_ID}.metainfo.xml",
+        "install -Dm644 ${FLATPAK_ID}.png /app/share/icons/hicolor/256x256/apps/${FLATPAK_ID}.png",
+        "install -Dm644 LICENSE /app/share/licenses/${FLATPAK_ID}/LICENSE"
       ],
       "sources": [
         {
