@@ -1,0 +1,20 @@
+name: Test Dronefall Flatpak
+
+on:
+  push:
+    branches: [new-pr]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-48
+      options: --privileged
+    steps:
+      - uses: actions/checkout@v4
+      - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          manifest-path: io.github.voidworks_interactive.DronefallGame.json
+          bundle: dronefall.flatpak
+          arch: x86_64
