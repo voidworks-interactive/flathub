@@ -2,7 +2,6 @@ name: Test Dronefall Flatpak
 
 on:
   push:
-    branches: [new-pr]
   workflow_dispatch:
 
 jobs:
