@@ -1,11 +1,12 @@
-name: Test Dronefall Flatpak
+name: CI
 
 on:
   push:
+    branches: [new-pr]
   workflow_dispatch:
 
 jobs:
-  build:
+  flatpak:
     runs-on: ubuntu-latest
     container:
       image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-48
